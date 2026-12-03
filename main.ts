@@ -258,9 +258,9 @@ function readPuzzle(text: string): Puzzle {
 
 // Deterministic budgets, counted in line solves (never the clock): the whole set stays far inside the
 // 60 s wall limit, and two runs of this program on the same input are byte-identical.
-const PER_PUZZLE_WORK = 200_000;
+const PER_PUZZLE_WORK = 280_000;
 const PER_PUZZLE_NODES = 120_000;
-const GLOBAL_WORK = 1_150_000;
+const GLOBAL_WORK = 1_300_000;
 
 const I = process.env.MAKEFUN_INPUT_DIR ?? '/input';
 const O = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
